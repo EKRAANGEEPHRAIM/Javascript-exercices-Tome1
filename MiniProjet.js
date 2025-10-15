@@ -10,6 +10,6 @@ const user = {
 
 };
 
-const userWithLanguage = {...user,language:"English"};
+
 
 console.log(profilUtilisateur(user));
